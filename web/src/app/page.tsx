@@ -23,7 +23,7 @@ export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center px-4 py-10 sm:py-16">
       <header className="mb-8 text-center sm:mb-12">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-[var(--accent)]">Stem Splitter</p>
+        <p className="text-xs font-medium uppercase tracking-[0.2em] text-[var(--accent)]">DM-4 Sonic Atomiser</p>
         <h1 className="mt-3 text-3xl font-semibold sm:text-4xl">Split any track into vocals, drums, bass, and melody</h1>
         <p className="mx-auto mt-4 max-w-lg text-[var(--ink-dim)]">
           {YOUTUBE_AVAILABLE
